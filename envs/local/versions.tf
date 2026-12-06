@@ -8,12 +8,12 @@ terraform {
     }
     kubernetes = {
       source  = "hashicorp/kubernetes"
-      version = "3.5.0"
+      version = "3.6.0"
     }
     # applies CRD-based manifests (cert-manager issuers) without needing the CRD at plan time
     kubectl = {
       source  = "alekc/kubectl"
-      version = "3.0.1"
+      version = "3.0.2"
     }
     random = {
       source  = "hashicorp/random"
