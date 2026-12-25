@@ -32,7 +32,7 @@ resource "helm_release" "cert_manager" {
   name             = "cert-manager"
   repository       = "https://charts.jetstack.io"
   chart            = "cert-manager"
-  version          = "v1.21.3"
+  version          = "v1.22.0"
   namespace        = "cert-manager"
   create_namespace = true
   wait             = true
@@ -93,7 +93,7 @@ resource "helm_release" "eck_operator" {
   name             = "elastic-operator"
   repository       = "https://helm.elastic.co"
   chart            = "eck-operator"
-  version          = "3.5.0"
+  version          = "3.6.0"
   namespace        = "elastic-system"
   create_namespace = true
   wait             = true
@@ -179,7 +179,7 @@ resource "helm_release" "eck_stack" {
   name       = "siem"
   chart      = "eck-stack"
   repository = "https://helm.elastic.co"
-  version    = "0.20.0"
+  version    = "0.21.0"
   namespace  = kubernetes_namespace_v1.siem.metadata[0].name
 
   values = [yamlencode({
